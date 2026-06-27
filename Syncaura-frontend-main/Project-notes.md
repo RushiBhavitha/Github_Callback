@@ -1,0 +1,14 @@
+Login Page:
+src/pages/???
+
+Signup Page:
+src/pages/???
+
+Dashboard:
+src/pages/???
+
+Routes:
+src/routes/???
+
+API Services:
+src/services/???
